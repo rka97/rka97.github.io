@@ -185,6 +185,12 @@ research on accelerating the training of neural networks by with Prof.
     Confidentiality, *with [Peter Richtárik](https://richtarik.org/index.html)*.
     {{< bibtex filename="KR2019gdci.bib" >}}
 
+# Thesis
+
+[Self-Tuning and Distributed Optimization Algorithms for Machine Learning](/pdfs/thesis.pdf)<br>
+Ph.D. Dissertation, Department of Electrical and Computer Engineering, Princeton University (September 2026).
+[PDF](/pdfs/thesis.pdf) and [Errata](/pdfs/thesis_errata.pdf).
+
 # Talks
 
 1.  [On the Convergence of Local SGD on Identical and Heterogeneous Data](https://sites.google.com/view/one-world-seminar-series-flow/archive?authuser=0#h.azhfwca3oax9)<br>
